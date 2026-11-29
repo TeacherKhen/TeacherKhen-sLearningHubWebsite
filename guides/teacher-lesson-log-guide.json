@@ -1,0 +1,88 @@
+{
+  "title": "Teacher Lesson Log & Planner",
+  "description": "A personal digital lesson-planning workspace where teachers can create, organize, save, and revisit lesson plans using an interactive calendar.",
+  "url": "https://debonair-teach-plan-flow.base44.app",
+  "access": "free",
+  "audience": "Teachers",
+  "instructions": [
+    {
+      "step": 1,
+      "heading": "Open the app and create an account",
+      "details": "Open the app link. Register with your name, email address, and password, or log in if you already have an account. Each teacher should use their own account so their lesson records stay separate."
+    },
+    {
+      "step": 2,
+      "heading": "Explore the home dashboard",
+      "details": "The dashboard provides quick access to your calendar, lesson creation page, saved lesson logs, and other planning tools. It may also show recent lessons and lesson statistics."
+    },
+    {
+      "step": 3,
+      "heading": "Open the calendar",
+      "details": "Choose Calendar from the navigation menu. Use the previous and next month controls to browse dates. Select Today to return to the current date. Dates with saved lessons may display an indicator or lesson count."
+    },
+    {
+      "step": 4,
+      "heading": "Select a date",
+      "details": "Click the date when you plan to teach the lesson. Review the lesson plans already saved for that date. You can create more than one lesson plan for the same date."
+    },
+    {
+      "step": 5,
+      "heading": "Create a lesson plan",
+      "details": "Choose Add Lesson or Create New Lesson. Enter the lesson title, date, subject, grade level, class or section, topic, learning objectives, materials, and duration as needed."
+    },
+    {
+      "step": 6,
+      "heading": "Write the lesson procedures",
+      "details": "Complete the lesson sections: Warm-up or Motivation; Presentation; Guided or Dependent Practice; Independent Practice; and Wrap-up or Assessment. Add assessment details, homework, teacher reflection, and remarks when needed."
+    },
+    {
+      "step": 7,
+      "heading": "Save your lesson",
+      "details": "Use the Save button and wait for the app to confirm that the lesson has been saved. If automatic saving is available, check the save-status message before leaving the editor. Do not close the page while it still indicates that changes are being saved."
+    },
+    {
+      "step": 8,
+      "heading": "Find and manage saved lessons",
+      "details": "Open All Lesson Logs to search, filter, and browse your saved plans. Open a lesson to review or edit it. Use Duplicate to create a separate copy for another class or date. Use Delete only when you are sure the lesson is no longer needed."
+    },
+    {
+      "step": 9,
+      "heading": "Use lesson templates",
+      "details": "If the templates feature is available, create reusable templates for subjects or recurring lesson formats. Select a template when starting a lesson, then customize the new lesson without changing the original template."
+    },
+    {
+      "step": 10,
+      "heading": "Print or export a lesson",
+      "details": "Open the lesson you want to keep as a document. Use the available Print or Export PDF option and review the output before printing or sharing it."
+    },
+    {
+      "step": 11,
+      "heading": "Log out safely",
+      "details": "When using a shared device, make sure your changes have been saved and log out of your account."
+    }
+  ],
+  "tips": [
+    "Use a descriptive lesson title so you can find the plan quickly later.",
+    "Select the correct date before writing the lesson.",
+    "You can save multiple lesson plans on the same date.",
+    "Use Duplicate when adapting a lesson for another class.",
+    "Check that the save status confirms your latest changes were saved.",
+    "Use your own account and do not share your password."
+  ],
+  "lesson_sections": [
+    "Warm-up / Motivation",
+    "Presentation",
+    "Guided / Dependent Practice",
+    "Independent Practice",
+    "Wrap-up / Assessment",
+    "Assessment / Evaluation",
+    "Homework / Assignment",
+    "Teacher's Reflection",
+    "Remarks / Additional Notes"
+  ],
+  "important_notes": [
+    "Lesson records are intended to be private to the account that created them.",
+    "The app's available features and page labels may change as it is updated.",
+    "If a lesson does not appear after saving, check the save confirmation and sign-in account before creating another copy."
+  ]
+}
