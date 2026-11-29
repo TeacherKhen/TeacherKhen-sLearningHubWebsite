@@ -229,6 +229,18 @@ const games = [
         grades: "Grades 1–6",
         access: "free"
     },
+   
+   {
+       title: "Teacher Lesson Log & Planner",
+       categories: ["phonics", "classroom", "vocabulary"],
+       guide: "guides/teacher-lesson-log.json",
+       url: "https://debonair-teach-plan-flow.base44.app",
+       image: "lesson log.gif",
+       category: "Teacher Tools",
+       grades: "Teachers",
+       access: "free"
+   },
+
 
     {
         title: "Halloween Monster Egg",
