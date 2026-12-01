@@ -1,0 +1,136 @@
+{
+  "title": "FlipQuest: Magic Card Adventure",
+  "description": "An interactive card-flipping game for reviewing vocabulary, pictures, sounds, and other classroom content. Teachers can prepare their own card sets, choose a game mode, and play individually or in teams using one-screen or two-screen layouts.",
+  "url": "https://flipquest.teacherkhen.com/",
+  "access": "free",
+  "audience": "Teachers and students; suitable for classroom use across elementary and other learner levels",
+  "instructions": [
+    {
+      "step": 1,
+      "heading": "Open FlipQuest",
+      "details": "Open the FlipQuest game link. On the title screen, choose Play to begin or open Settings to prepare or edit your card content."
+    },
+    {
+      "step": 2,
+      "heading": "Prepare your card content",
+      "details": "In Settings, add the content you want students to review. A card item can use text, an image, or audio. For Matching and Quiz activities, prepare both sides of each item. For Reveal activities, prepare the content needed for each card."
+    },
+    {
+      "step": 3,
+      "heading": "Choose a game mode",
+      "details": "Select one of the three available modes: Matching, Quiz, or Reveal. Matching asks players to find related cards. Quiz presents a card for students to respond to using the on-screen controls. Reveal displays a card's content for review before moving to the next card."
+    },
+    {
+      "step": 4,
+      "heading": "Choose the screen layout",
+      "details": "Choose One-Screen Mode when the class will play on one shared display. Choose Two-Screen Mode for a team-versus-team layout, with a separate play area for each team."
+    },
+    {
+      "step": 5,
+      "heading": "Start the game",
+      "details": "Start the activity and read the on-screen prompt. Students select a card by clicking or touching it. The selected card or cards move to the centre display area so the class can inspect the content."
+    },
+    {
+      "step": 6,
+      "heading": "Play Matching mode",
+      "details": "Select two cards to reveal their content. Decide whether the two cards belong together. Use the matching or not-matching controls when they appear, then select Next when prompted to continue."
+    },
+    {
+      "step": 7,
+      "heading": "Play Quiz mode",
+      "details": "Select a card to reveal its content. Read or listen to the item, then use the available response controls to check the answer or return to card selection. Continue with Next when prompted."
+    },
+    {
+      "step": 8,
+      "heading": "Play Reveal mode",
+      "details": "Select a card to reveal its content. Use the displayed word, picture, or audio as a review prompt. Select Next to continue to another card."
+    },
+    {
+      "step": 9,
+      "heading": "Use the classroom controls",
+      "details": "Use the available music and sound controls to turn audio on or off and adjust volume. Use Full Screen when presenting on a projector or interactive whiteboard. In team mode, monitor each team's score, timer, and remaining cards."
+    },
+    {
+      "step": 10,
+      "heading": "Finish and review the results",
+      "details": "The game displays results when a team or game session finishes. In team play, each team's result is shown when that team completes its round. Review the scores and use Play Again or Home if those options are shown."
+    },
+    {
+      "step": 11,
+      "heading": "Save and reuse your card set",
+      "details": "Use the game's Export option in Settings to download your prepared lesson as a JSON file. Keep the exported file in a safe folder so you can reuse it or move it to another device. Use Import to load a previously exported FlipQuest JSON file."
+    },
+    {
+      "step": 12,
+      "heading": "Share a lesson through the Community",
+      "details": "In Teacher Khen's Learning Hub Community, choose FlipQuest: Magic Card Adventure when uploading a lesson and select the access option shown by the Community page. Upload the JSON file exported from FlipQuest."
+    }
+  ],
+  "tips": [
+    "Use short, clear words and images that are easy for students to recognize.",
+    "For Matching and Quiz modes, make sure every item has the required two related sides.",
+    "For Reveal mode, prepare at least one valid content side for each card.",
+    "Use images with a clear subject and crop away unnecessary background details when possible.",
+    "Keep audio clips short so students can listen and respond without long pauses.",
+    "Test the card set once before using it with the whole class.",
+    "Use One-Screen Mode for whole-class participation and Two-Screen Mode for team competitions.",
+    "On an interactive whiteboard, students can tap the cards directly.",
+    "Export a backup JSON file after preparing or updating a card set.",
+    "Keep exported lesson files below the Community upload limit of 10 MiB."
+  ],
+  "game_modes": [
+    {
+      "name": "Matching",
+      "purpose": "Students find and identify two related cards.",
+      "how_to_play": [
+        "Select one card.",
+        "Select a second card.",
+        "Compare the revealed content.",
+        "Confirm whether the two cards match.",
+        "Use Next when prompted to continue."
+      ]
+    },
+    {
+      "name": "Quiz",
+      "purpose": "Students respond to a revealed card or prompt.",
+      "how_to_play": [
+        "Select a card.",
+        "Study the revealed content.",
+        "Use the response controls shown on screen.",
+        "Continue to the next card when prompted."
+      ]
+    },
+    {
+      "name": "Reveal",
+      "purpose": "Students review one item at a time.",
+      "how_to_play": [
+        "Select a card.",
+        "View or listen to the revealed content.",
+        "Select Next to continue."
+      ]
+    }
+  ],
+  "supported_content": [
+    "Text cards",
+    "Image cards",
+    "Audio cards"
+  ],
+  "screen_layouts": [
+    {
+      "name": "One-Screen Mode",
+      "description": "A single shared game board for whole-class play or teacher-led review."
+    },
+    {
+      "name": "Two-Screen Mode",
+      "description": "A team layout with a separate play area for each team."
+    }
+  ],
+  "important_notes": [
+    "The guide describes the game modes and Community lesson format documented for FlipQuest. Exact button labels may vary slightly with game updates.",
+    "A valid Community lesson JSON uses game value 'flipping-cards', version 1, a mode of 'matching', 'quiz', or 'reveal', and an items array.",
+    "Each lesson item must have a string id and a valid content object in a. Matching and Quiz items must also include a valid content object in b. Reveal items do not require b.",
+    "A content object uses type 'text', 'image', or 'audio'. Text content uses a text string. Image and audio content use embedded data strings with the corresponding data:image/ or data:audio/ prefix.",
+    "The Community validator accepts an optional assets object. The total uploaded lesson JSON must not exceed 10 MiB.",
+    "Do not upload passwords, private student information, or other sensitive personal data in lesson files."
+  ]
+}
