@@ -241,6 +241,16 @@ const games = [
     },
 
     {
+        title: "Card Flipping",
+        categories: ["phonics", "vocabulary", "classroom", "action"],
+        url: "http://card-flipping.teacherkhen.com/",
+        guide: "guides/card-flipping-instructions.json",
+        image: "flip.gif",
+        grades: "Grades 1–6",
+        access: "free"
+    },
+
+    {
         title: "Halloween Monster Egg",
         categories: ["classroom", "action", "vocabulary"],
         guide: "guides/monster-egg.json",
