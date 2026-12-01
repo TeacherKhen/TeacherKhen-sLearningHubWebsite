@@ -192,6 +192,52 @@ const setWords = d => {
     )
   );
   
+  // ============================================
+// FLIPQUEST: MAGIC CARD ADVENTURE
+// ============================================
+
+const hasFlippingCards = d =>
+  !!d &&
+  !Array.isArray(d) &&
+  d.game === 'flipping-cards' &&
+  d.version === 1 &&
+  ['matching', 'quiz', 'reveal'].includes(d.mode) &&
+  Array.isArray(d.items) &&
+  d.items.length >= 1 &&
+  d.items.length <= 120 &&
+  d.items.every(item => {
+    const validPart = part =>
+      !!part &&
+      ['text', 'image', 'audio'].includes(part.type) &&
+      (
+        part.type === 'text'
+          ? typeof part.text === 'string' &&
+            part.text.trim().length > 0
+          : typeof part.data === 'string' &&
+            (
+              part.type === 'image'
+                ? part.data.startsWith('data:image/')
+                : part.data.startsWith('data:audio/')
+            )
+      );
+
+    return !!item &&
+      typeof item.id === 'string' &&
+      validPart(item.a) &&
+      (d.mode === 'reveal' || validPart(item.b));
+  }) &&
+  (
+    d.assets == null ||
+    (typeof d.assets === 'object' && !Array.isArray(d.assets))
+  );
+
+const flippingCardsPreview = d =>
+  d.items.slice(0, 18).map((item, i) =>
+    item.a?.type === 'text'
+      ? item.a.text
+      : `Card ${i + 1}`
+  );
+  
   const GAMES = {
 
     'click-it': base(
@@ -333,6 +379,15 @@ const setWords = d => {
       'PHONICSPREMIUM',
       hasPremiumBoard,
       premiumBoardWords
+    ),
+
+    'flipping-cards': base(
+      'FlipQuest: Magic Card Adventure',
+      'https://YOUR-FLIPQUEST-GAME-URL/',
+      'free',
+     'FLIPPINGCARDS',
+      hasFlippingCards,
+      flippingCardsPreview
     ),
 
     // Fishing Vocabulary Adventure
