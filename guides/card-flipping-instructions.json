@@ -1,192 +1,82 @@
 {
   "title": "Card Flipping",
   "description": "A free interactive card game for teachers and students. Use it for phonics, vocabulary, grammar, reading, science, math, PE, and other classroom review activities. Choose Matching, Quiz, or Reveal mode, then play on one screen or with two teams.",
-  "url": "http://card-flipping.teacherkhen.com/",
-  "access": "free",
-  "audience": "Teachers and students; suitable for elementary classrooms and adaptable to other learner levels.",
-  "quick_start": [
-    "Open Card Flipping.",
-    "Choose a game mode: Matching, Quiz, or Reveal.",
-    "Choose One-Screen Mode or Two-Team Mode.",
-    "Prepare or import your cards.",
-    "Start playing. Tap or click a card to reveal it.",
-    "Follow the instructions for the selected mode and check the scores or results."
+  "steps": [
+    "Open Card Flipping at http://card-flipping.teacherkhen.com/ on your computer, tablet, or interactive touchscreen.",
+    "Choose one of the three game modes: Matching, Quiz, or Reveal. Read the mode instructions below so you know what students need to do.",
+    "Choose One-Screen Mode for the whole class to play together, or Two-Team Mode to let Team A and Team B play in separate areas.",
+    "Prepare your cards. Add your own words, pictures, questions, or other lesson content, or import a card set you have already saved.",
+    "Choose the card layout and the number of cards per line. Use fewer cards for an easier activity and more cards for a bigger challenge.",
+    "Start the game. Students take turns tapping or clicking a card to flip it and reveal what is on it.",
+    "Follow the rules for the selected mode: find matching pairs, answer the revealed question, or use the revealed card for a guessing or speaking activity.",
+    "Keep track of the scores and results while students play. In Two-Team Mode, each team plays in its own area.",
+    "When the round is finished, review the results. Start another round or prepare a different card set for your next lesson."
   ],
-  "how_to_play": {
-    "heading": "How to Play – Step by Step",
-    "steps": [
-      {
-        "step": 1,
-        "heading": "Open the game",
-        "details": "Go to http://card-flipping.teacherkhen.com/. Open the game on your computer, tablet, or interactive touchscreen."
-      },
-      {
-        "step": 2,
-        "heading": "Choose a game mode",
-        "details": "Select Matching, Quiz, or Reveal. Each mode has a different way to use the cards. Read the mode instructions below before starting."
-      },
-      {
-        "step": 3,
-        "heading": "Choose how to play",
-        "details": "Choose One-Screen Mode for one shared class game. Choose Two-Team Mode when Team A and Team B need separate playing areas. In Two-Team Mode, each team uses its own side of the screen."
-      },
-      {
-        "step": 4,
-        "heading": "Prepare your cards",
-        "details": "Use the available card editor to add your lesson content, or import a card set you have already saved. Cards can contain text, pictures, or audio, depending on the content you prepare."
-      },
-      {
-        "step": 5,
-        "heading": "Set the card layout",
-        "details": "Choose how many cards to show in each row using the layout settings. Use fewer cards for a simpler activity and more cards for a harder review. Check that the words and pictures are easy for students to see."
-      },
-      {
-        "step": 6,
-        "heading": "Start the activity",
-        "details": "Begin the game. Students take turns tapping or clicking cards. A selected card flips to show its content. In Matching mode, selected cards move to the centre so students can compare them."
-      },
-      {
-        "step": 7,
-        "heading": "Follow the instructions for your mode",
-        "details": "Use the instructions for Matching, Quiz, or Reveal below. The way students respond is different in each mode."
-      },
-      {
-        "step": 8,
-        "heading": "Check scores and results",
-        "details": "Watch the score and timer while students play. In Two-Team Mode, each team has its own playing area and score. A team's result appears when that team finishes."
-      },
-      {
-        "step": 9,
-        "heading": "Play again or use another card set",
-        "details": "When the activity is finished, review the results. Start another round or load a different set of cards for your next lesson."
-      }
-    ]
-  },
-  "game_modes": [
+  "sections": [
     {
-      "name": "Matching Mode",
-      "purpose": "Students find two cards that belong together, such as a word and its picture, a question and its answer, or a word and its meaning.",
-      "how_to_play": [
-        "Look at all the face-down cards.",
+      "heading": "🃏 Matching Mode",
+      "steps": [
+        "The goal is to find two cards that belong together, such as a word and its picture.",
         "Tap or click one card to flip it and reveal its content.",
-        "Tap or click a second card to reveal it.",
-        "Look carefully at both cards. Decide whether they match.",
-        "The game checks the pair automatically. If they match, the cards move to the centre and stay there. If they do not match, follow the on-screen game flow and try another pair.",
-        "Continue until all the pairs have been found or the round ends."
-      ],
-      "example": "Card 1 shows the word APPLE. Card 2 shows a picture of an apple. These two cards match."
+        "Tap or click a second card to reveal its content.",
+        "Look at both cards and decide whether they match. The game checks the pair automatically.",
+        "If the cards match, they move to the centre and stay there. If they do not match, continue by choosing another pair.",
+        "Keep playing until all matching pairs have been found or the round ends.",
+        "Example: Match the word APPLE with the picture of an apple."
+      ]
     },
     {
-      "name": "Quiz Mode",
-      "purpose": "Students answer a question or respond to the content revealed on a card.",
-      "how_to_play": [
-        "Take turns choosing a card.",
-        "Tap or click the card to reveal the question, word, or picture.",
-        "Read the card or listen to its audio. Give your answer before checking.",
-        "Use the on-screen correct or incorrect response control (such as the check or X) to record the result.",
-        "Continue to the next card and let another student or team member have a turn.",
-        "Keep playing until the cards or round are finished, then review the score."
-      ],
-      "example": "A card shows a picture of a banana. Ask, “What is this?” The student says “banana,” and the teacher records whether the answer is correct."
+      "heading": "❓ Quiz Mode",
+      "steps": [
+        "Choose a card and tap or click it to reveal a question, word, or picture.",
+        "Ask the student to read, identify, or answer what is shown.",
+        "Give the student time to answer before recording the result.",
+        "Use the correct/check or incorrect/X response control provided in the game to record the answer.",
+        "Continue with another card and give other students or team members a turn.",
+        "Example: Reveal a picture of a banana and ask, “What is this?” The student answers, “It is a banana.”"
+      ]
     },
     {
-      "name": "Reveal Mode",
-      "purpose": "The teacher reveals one card at a time for guessing, speaking, recall, or discussion activities.",
-      "how_to_play": [
-        "Choose a card to reveal.",
-        "Ask students to guess, name, read, describe, or explain what they see or hear.",
-        "Let the student answer before revealing or discussing the response.",
-        "Use the on-screen X or incorrect control when you need to record an incorrect response.",
-        "Move on to another card and continue the activity."
-      ],
-      "example": "Reveal a picture of a tiger without saying its name. Students guess the animal and then say a sentence about it."
+      "heading": "👀 Reveal Mode",
+      "steps": [
+        "Choose a card and tap or click it to reveal what is hidden.",
+        "Ask students to guess, name, read, describe, remember, or explain the revealed content.",
+        "Let students answer before discussing the answer as a class.",
+        "Use the incorrect/X control when you need to record an incorrect response.",
+        "Choose another card and continue the activity.",
+        "Example: Reveal a picture of a tiger and ask students to name the animal or make a sentence about it."
+      ]
+    },
+    {
+      "heading": "👥 Choose a Playing Setup",
+      "steps": [
+        "One-Screen Mode: The whole class uses one shared game area. Display it on a projector, TV, or interactive whiteboard, and let students take turns.",
+        "Two-Team Mode: Team A and Team B play in separate areas. Each team uses its own side of the screen and has its own score tracking.",
+        "In Two-Team Mode, remind students to touch only the cards on their team's side."
+      ]
+    },
+    {
+      "heading": "📚 Ideas for Classroom Activities",
+      "steps": [
+        "Phonics: Match letters or sounds with pictures and words.",
+        "Vocabulary: Match words with pictures, meanings, or definitions.",
+        "Grammar: Reveal a sentence and ask students to identify or correct it.",
+        "Reading: Reveal a word or picture and ask students to make a sentence.",
+        "Science: Match animals, objects, or body parts with their names or functions.",
+        "Math: Match number sentences with their answers.",
+        "PE: Reveal an action or exercise for students to demonstrate.",
+        "General Review: Use questions and answers for a whole-class or team competition."
+      ]
     }
   ],
-  "playing_setups": [
-    {
-      "name": "One-Screen Mode",
-      "description": "The whole class shares one game area. The teacher can display the game on a projector, large TV, or interactive whiteboard. Students take turns choosing cards."
-    },
-    {
-      "name": "Two-Team Mode",
-      "description": "Team A and Team B play in separate areas. Each team has its own cards and score area. Students can interact with their own side, and each team's result is shown when that team finishes."
-    }
-  ],
-  "prepare_your_cards": {
-    "heading": "What Can I Put on the Cards?",
-    "details": "Prepare cards that match your lesson objective. Depending on the editor and selected card content, you can use text, pictures, and audio.",
-    "ideas": [
-      "A word and its matching picture",
-      "A letter and its phonics sound",
-      "A question and its answer",
-      "A word and its definition",
-      "A picture and its name",
-      "A sentence and a grammar correction",
-      "A number and its answer"
-    ]
-  },
-  "classroom_ideas": [
-    {
-      "subject": "Phonics",
-      "activity": "Match a letter, sound, or word with the correct picture."
-    },
-    {
-      "subject": "Vocabulary",
-      "activity": "Match words with pictures, meanings, or translations."
-    },
-    {
-      "subject": "Grammar",
-      "activity": "Reveal a sentence and ask students to identify or correct the grammar."
-    },
-    {
-      "subject": "Reading",
-      "activity": "Reveal a word or picture and ask students to make a sentence."
-    },
-    {
-      "subject": "Science",
-      "activity": "Match an object, animal, or body part with its name or function."
-    },
-    {
-      "subject": "Math",
-      "activity": "Match a number sentence with its answer."
-    },
-    {
-      "subject": "PE",
-      "activity": "Reveal an exercise or movement for students to demonstrate."
-    },
-    {
-      "subject": "General Review",
-      "activity": "Use questions, pictures, and answers for a whole-class or team competition."
-    }
-  ],
+  "jsonHelp": true,
   "tips": [
     "Start with a small number of cards when students are new to the game.",
-    "Use large, clear pictures and short words.",
-    "For Matching mode, make sure the two cards in each pair are clearly related.",
-    "For Quiz mode, prepare questions that have clear expected answers.",
-    "For Reveal mode, use cards that encourage students to guess, speak, remember, or explain.",
+    "Use large, clear pictures and short words so students can read the cards easily.",
+    "For Matching Mode, make sure each pair has a clear connection.",
+    "For Quiz Mode, prepare questions with clear expected answers.",
+    "For Reveal Mode, choose content that encourages students to guess, speak, remember, or explain.",
     "Let students say their answers aloud to practise speaking and pronunciation.",
-    "Use One-Screen Mode for whole-class review and Two-Team Mode for team competitions.",
-    "Test your card set before the lesson so you know the content is correct."
-  ],
-  "save_and_reuse": {
-    "heading": "Save and Reuse Your Cards",
-    "steps": [
-      "When your card set is ready, use the game's Export option to save it as a JSON file, if available in the game.",
-      "Keep the downloaded JSON file in a folder where you can find it later.",
-      "To use the same activity again, open Card Flipping and use Import to load your saved JSON file.",
-      "You can prepare different card sets for different classes, subjects, or lessons."
-    ]
-  },
-  "supported_content": [
-    "Text",
-    "Images",
-    "Audio"
-  ],
-  "important_notes": [
-    "Card Flipping is a free game.",
-    "The game can be used for phonics, vocabulary, classroom activities, action activities, and other subjects.",
-    "The exact buttons and settings may look slightly different after future game updates. Follow the labels shown in the game.",
-    "Do not include private student information in card sets that you share."
+    "Test your card set before class to make sure the content is correct."
   ]
 }
