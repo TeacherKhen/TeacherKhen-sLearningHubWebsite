@@ -1,136 +1,192 @@
 {
-  "title": "FlipQuest: Magic Card Adventure",
-  "description": "An interactive card-flipping game for reviewing vocabulary, pictures, sounds, and other classroom content. Teachers can prepare their own card sets, choose a game mode, and play individually or in teams using one-screen or two-screen layouts.",
-  "url": "https://flipquest.teacherkhen.com/",
+  "title": "Card Flipping",
+  "description": "A free interactive card game for teachers and students. Use it for phonics, vocabulary, grammar, reading, science, math, PE, and other classroom review activities. Choose Matching, Quiz, or Reveal mode, then play on one screen or with two teams.",
+  "url": "http://card-flipping.teacherkhen.com/",
   "access": "free",
-  "audience": "Teachers and students; suitable for classroom use across elementary and other learner levels",
-  "instructions": [
+  "audience": "Teachers and students; suitable for elementary classrooms and adaptable to other learner levels.",
+  "quick_start": [
+    "Open Card Flipping.",
+    "Choose a game mode: Matching, Quiz, or Reveal.",
+    "Choose One-Screen Mode or Two-Team Mode.",
+    "Prepare or import your cards.",
+    "Start playing. Tap or click a card to reveal it.",
+    "Follow the instructions for the selected mode and check the scores or results."
+  ],
+  "how_to_play": {
+    "heading": "How to Play – Step by Step",
+    "steps": [
+      {
+        "step": 1,
+        "heading": "Open the game",
+        "details": "Go to http://card-flipping.teacherkhen.com/. Open the game on your computer, tablet, or interactive touchscreen."
+      },
+      {
+        "step": 2,
+        "heading": "Choose a game mode",
+        "details": "Select Matching, Quiz, or Reveal. Each mode has a different way to use the cards. Read the mode instructions below before starting."
+      },
+      {
+        "step": 3,
+        "heading": "Choose how to play",
+        "details": "Choose One-Screen Mode for one shared class game. Choose Two-Team Mode when Team A and Team B need separate playing areas. In Two-Team Mode, each team uses its own side of the screen."
+      },
+      {
+        "step": 4,
+        "heading": "Prepare your cards",
+        "details": "Use the available card editor to add your lesson content, or import a card set you have already saved. Cards can contain text, pictures, or audio, depending on the content you prepare."
+      },
+      {
+        "step": 5,
+        "heading": "Set the card layout",
+        "details": "Choose how many cards to show in each row using the layout settings. Use fewer cards for a simpler activity and more cards for a harder review. Check that the words and pictures are easy for students to see."
+      },
+      {
+        "step": 6,
+        "heading": "Start the activity",
+        "details": "Begin the game. Students take turns tapping or clicking cards. A selected card flips to show its content. In Matching mode, selected cards move to the centre so students can compare them."
+      },
+      {
+        "step": 7,
+        "heading": "Follow the instructions for your mode",
+        "details": "Use the instructions for Matching, Quiz, or Reveal below. The way students respond is different in each mode."
+      },
+      {
+        "step": 8,
+        "heading": "Check scores and results",
+        "details": "Watch the score and timer while students play. In Two-Team Mode, each team has its own playing area and score. A team's result appears when that team finishes."
+      },
+      {
+        "step": 9,
+        "heading": "Play again or use another card set",
+        "details": "When the activity is finished, review the results. Start another round or load a different set of cards for your next lesson."
+      }
+    ]
+  },
+  "game_modes": [
     {
-      "step": 1,
-      "heading": "Open FlipQuest",
-      "details": "Open the FlipQuest game link. On the title screen, choose Play to begin or open Settings to prepare or edit your card content."
+      "name": "Matching Mode",
+      "purpose": "Students find two cards that belong together, such as a word and its picture, a question and its answer, or a word and its meaning.",
+      "how_to_play": [
+        "Look at all the face-down cards.",
+        "Tap or click one card to flip it and reveal its content.",
+        "Tap or click a second card to reveal it.",
+        "Look carefully at both cards. Decide whether they match.",
+        "The game checks the pair automatically. If they match, the cards move to the centre and stay there. If they do not match, follow the on-screen game flow and try another pair.",
+        "Continue until all the pairs have been found or the round ends."
+      ],
+      "example": "Card 1 shows the word APPLE. Card 2 shows a picture of an apple. These two cards match."
     },
     {
-      "step": 2,
-      "heading": "Prepare your card content",
-      "details": "In Settings, add the content you want students to review. A card item can use text, an image, or audio. For Matching and Quiz activities, prepare both sides of each item. For Reveal activities, prepare the content needed for each card."
+      "name": "Quiz Mode",
+      "purpose": "Students answer a question or respond to the content revealed on a card.",
+      "how_to_play": [
+        "Take turns choosing a card.",
+        "Tap or click the card to reveal the question, word, or picture.",
+        "Read the card or listen to its audio. Give your answer before checking.",
+        "Use the on-screen correct or incorrect response control (such as the check or X) to record the result.",
+        "Continue to the next card and let another student or team member have a turn.",
+        "Keep playing until the cards or round are finished, then review the score."
+      ],
+      "example": "A card shows a picture of a banana. Ask, “What is this?” The student says “banana,” and the teacher records whether the answer is correct."
     },
     {
-      "step": 3,
-      "heading": "Choose a game mode",
-      "details": "Select one of the three available modes: Matching, Quiz, or Reveal. Matching asks players to find related cards. Quiz presents a card for students to respond to using the on-screen controls. Reveal displays a card's content for review before moving to the next card."
+      "name": "Reveal Mode",
+      "purpose": "The teacher reveals one card at a time for guessing, speaking, recall, or discussion activities.",
+      "how_to_play": [
+        "Choose a card to reveal.",
+        "Ask students to guess, name, read, describe, or explain what they see or hear.",
+        "Let the student answer before revealing or discussing the response.",
+        "Use the on-screen X or incorrect control when you need to record an incorrect response.",
+        "Move on to another card and continue the activity."
+      ],
+      "example": "Reveal a picture of a tiger without saying its name. Students guess the animal and then say a sentence about it."
+    }
+  ],
+  "playing_setups": [
+    {
+      "name": "One-Screen Mode",
+      "description": "The whole class shares one game area. The teacher can display the game on a projector, large TV, or interactive whiteboard. Students take turns choosing cards."
     },
     {
-      "step": 4,
-      "heading": "Choose the screen layout",
-      "details": "Choose One-Screen Mode when the class will play on one shared display. Choose Two-Screen Mode for a team-versus-team layout, with a separate play area for each team."
+      "name": "Two-Team Mode",
+      "description": "Team A and Team B play in separate areas. Each team has its own cards and score area. Students can interact with their own side, and each team's result is shown when that team finishes."
+    }
+  ],
+  "prepare_your_cards": {
+    "heading": "What Can I Put on the Cards?",
+    "details": "Prepare cards that match your lesson objective. Depending on the editor and selected card content, you can use text, pictures, and audio.",
+    "ideas": [
+      "A word and its matching picture",
+      "A letter and its phonics sound",
+      "A question and its answer",
+      "A word and its definition",
+      "A picture and its name",
+      "A sentence and a grammar correction",
+      "A number and its answer"
+    ]
+  },
+  "classroom_ideas": [
+    {
+      "subject": "Phonics",
+      "activity": "Match a letter, sound, or word with the correct picture."
     },
     {
-      "step": 5,
-      "heading": "Start the game",
-      "details": "Start the activity and read the on-screen prompt. Students select a card by clicking or touching it. The selected card or cards move to the centre display area so the class can inspect the content."
+      "subject": "Vocabulary",
+      "activity": "Match words with pictures, meanings, or translations."
     },
     {
-      "step": 6,
-      "heading": "Play Matching mode",
-      "details": "Select two cards to reveal their content. Decide whether the two cards belong together. Use the matching or not-matching controls when they appear, then select Next when prompted to continue."
+      "subject": "Grammar",
+      "activity": "Reveal a sentence and ask students to identify or correct the grammar."
     },
     {
-      "step": 7,
-      "heading": "Play Quiz mode",
-      "details": "Select a card to reveal its content. Read or listen to the item, then use the available response controls to check the answer or return to card selection. Continue with Next when prompted."
+      "subject": "Reading",
+      "activity": "Reveal a word or picture and ask students to make a sentence."
     },
     {
-      "step": 8,
-      "heading": "Play Reveal mode",
-      "details": "Select a card to reveal its content. Use the displayed word, picture, or audio as a review prompt. Select Next to continue to another card."
+      "subject": "Science",
+      "activity": "Match an object, animal, or body part with its name or function."
     },
     {
-      "step": 9,
-      "heading": "Use the classroom controls",
-      "details": "Use the available music and sound controls to turn audio on or off and adjust volume. Use Full Screen when presenting on a projector or interactive whiteboard. In team mode, monitor each team's score, timer, and remaining cards."
+      "subject": "Math",
+      "activity": "Match a number sentence with its answer."
     },
     {
-      "step": 10,
-      "heading": "Finish and review the results",
-      "details": "The game displays results when a team or game session finishes. In team play, each team's result is shown when that team completes its round. Review the scores and use Play Again or Home if those options are shown."
+      "subject": "PE",
+      "activity": "Reveal an exercise or movement for students to demonstrate."
     },
     {
-      "step": 11,
-      "heading": "Save and reuse your card set",
-      "details": "Use the game's Export option in Settings to download your prepared lesson as a JSON file. Keep the exported file in a safe folder so you can reuse it or move it to another device. Use Import to load a previously exported FlipQuest JSON file."
-    },
-    {
-      "step": 12,
-      "heading": "Share a lesson through the Community",
-      "details": "In Teacher Khen's Learning Hub Community, choose FlipQuest: Magic Card Adventure when uploading a lesson and select the access option shown by the Community page. Upload the JSON file exported from FlipQuest."
+      "subject": "General Review",
+      "activity": "Use questions, pictures, and answers for a whole-class or team competition."
     }
   ],
   "tips": [
-    "Use short, clear words and images that are easy for students to recognize.",
-    "For Matching and Quiz modes, make sure every item has the required two related sides.",
-    "For Reveal mode, prepare at least one valid content side for each card.",
-    "Use images with a clear subject and crop away unnecessary background details when possible.",
-    "Keep audio clips short so students can listen and respond without long pauses.",
-    "Test the card set once before using it with the whole class.",
-    "Use One-Screen Mode for whole-class participation and Two-Screen Mode for team competitions.",
-    "On an interactive whiteboard, students can tap the cards directly.",
-    "Export a backup JSON file after preparing or updating a card set.",
-    "Keep exported lesson files below the Community upload limit of 10 MiB."
+    "Start with a small number of cards when students are new to the game.",
+    "Use large, clear pictures and short words.",
+    "For Matching mode, make sure the two cards in each pair are clearly related.",
+    "For Quiz mode, prepare questions that have clear expected answers.",
+    "For Reveal mode, use cards that encourage students to guess, speak, remember, or explain.",
+    "Let students say their answers aloud to practise speaking and pronunciation.",
+    "Use One-Screen Mode for whole-class review and Two-Team Mode for team competitions.",
+    "Test your card set before the lesson so you know the content is correct."
   ],
-  "game_modes": [
-    {
-      "name": "Matching",
-      "purpose": "Students find and identify two related cards.",
-      "how_to_play": [
-        "Select one card.",
-        "Select a second card.",
-        "Compare the revealed content.",
-        "Confirm whether the two cards match.",
-        "Use Next when prompted to continue."
-      ]
-    },
-    {
-      "name": "Quiz",
-      "purpose": "Students respond to a revealed card or prompt.",
-      "how_to_play": [
-        "Select a card.",
-        "Study the revealed content.",
-        "Use the response controls shown on screen.",
-        "Continue to the next card when prompted."
-      ]
-    },
-    {
-      "name": "Reveal",
-      "purpose": "Students review one item at a time.",
-      "how_to_play": [
-        "Select a card.",
-        "View or listen to the revealed content.",
-        "Select Next to continue."
-      ]
-    }
-  ],
+  "save_and_reuse": {
+    "heading": "Save and Reuse Your Cards",
+    "steps": [
+      "When your card set is ready, use the game's Export option to save it as a JSON file, if available in the game.",
+      "Keep the downloaded JSON file in a folder where you can find it later.",
+      "To use the same activity again, open Card Flipping and use Import to load your saved JSON file.",
+      "You can prepare different card sets for different classes, subjects, or lessons."
+    ]
+  },
   "supported_content": [
-    "Text cards",
-    "Image cards",
-    "Audio cards"
-  ],
-  "screen_layouts": [
-    {
-      "name": "One-Screen Mode",
-      "description": "A single shared game board for whole-class play or teacher-led review."
-    },
-    {
-      "name": "Two-Screen Mode",
-      "description": "A team layout with a separate play area for each team."
-    }
+    "Text",
+    "Images",
+    "Audio"
   ],
   "important_notes": [
-    "The guide describes the game modes and Community lesson format documented for FlipQuest. Exact button labels may vary slightly with game updates.",
-    "A valid Community lesson JSON uses game value 'flipping-cards', version 1, a mode of 'matching', 'quiz', or 'reveal', and an items array.",
-    "Each lesson item must have a string id and a valid content object in a. Matching and Quiz items must also include a valid content object in b. Reveal items do not require b.",
-    "A content object uses type 'text', 'image', or 'audio'. Text content uses a text string. Image and audio content use embedded data strings with the corresponding data:image/ or data:audio/ prefix.",
-    "The Community validator accepts an optional assets object. The total uploaded lesson JSON must not exceed 10 MiB.",
-    "Do not upload passwords, private student information, or other sensitive personal data in lesson files."
+    "Card Flipping is a free game.",
+    "The game can be used for phonics, vocabulary, classroom activities, action activities, and other subjects.",
+    "The exact buttons and settings may look slightly different after future game updates. Follow the labels shown in the game.",
+    "Do not include private student information in card sets that you share."
   ]
 }
