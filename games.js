@@ -326,6 +326,17 @@ const games = [
        grades: "Grades 1–6",
        access: "premium"
    },
+   
+   {
+       title: "My Favorite Subject",
+       categories: ["english", "vocabulary", "classroom", "action"],
+       guide: "guides/my-favorite-subject-instruction-guide.json",
+       url: "https://my-favorite-subject.teacherkhen.com/",
+       image: "subject.gif",
+       category: "English",
+       grades: "Grade 5",
+       access: "premium"
+   },
 
 ];
 
