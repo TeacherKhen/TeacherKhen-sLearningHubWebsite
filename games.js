@@ -329,7 +329,7 @@ const games = [
    
    {
        title: "My Favorite Subject",
-       categories: ["english", "vocabulary", "classroom", "action"],
+       categories: ["vocabulary", "classroom", "action"],
        guide: "guides/my-favorite-subject-instruction-guide.json",
        url: "https://my-favorite-subject.teacherkhen.com/",
        image: "subject.gif",
