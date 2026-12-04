@@ -160,7 +160,7 @@ const setWords = d => {
     Number(d.winScore) >= 1;
 
   // =========================================================
-  // GAME REGISTRY — ALL 19 GAMES
+  // GAME REGISTRY — ALL 20 GAMES
   // =========================================================
 
   const hasRandomPicker = d =>
@@ -238,6 +238,41 @@ const flippingCardsPreview = d =>
       : `Card ${i + 1}`
   );
   
+  // MY FAVORITE SUBJECT — WONDER WORLD 5 UNIT 4
+  // Strict format/game identity prevents another game's JSON
+  // (including Hoop It Up) from being accepted for this connector.
+  const hasFavoriteSubject = d =>
+    !!d &&
+    !Array.isArray(d) &&
+    d.game === 'my-favorite-subject' &&
+    d.format === 'wonder-world-5-unit-4' &&
+    d.version === 1 &&
+    Array.isArray(d.subjects) &&
+    d.subjects.length > 0 &&
+    d.subjects.length <= 200 &&
+    d.subjects.every(s =>
+      s &&
+      typeof s.id === 'string' &&
+      typeof s.name === 'string' &&
+      s.name.trim().length > 0 &&
+      (s.image == null || typeof s.image === 'string')
+    ) &&
+    Array.isArray(d.students) &&
+    d.students.length > 0 &&
+    d.students.length <= 200 &&
+    d.students.every(s => typeof s === 'string') &&
+    !!d.spot &&
+    !!d.spot.items &&
+    Array.isArray(d.spot.items.left) &&
+    Array.isArray(d.spot.items.right) &&
+    (d.assets == null ||
+      (typeof d.assets === 'object' && !Array.isArray(d.assets))) &&
+    (d.settings == null ||
+      (typeof d.settings === 'object' && !Array.isArray(d.settings)));
+
+  const favoriteSubjectPreview = d =>
+    d.subjects.map(s => s.name);
+
   const GAMES = {
 
     'click-it': base(
@@ -519,6 +554,20 @@ const flippingCardsPreview = d =>
         .slice(0, Number(d.columnCount))
         .flat()
         .map(item => item.kind === 'word' ? item.label : 'Picture')
+    ),
+
+    // =====================================================
+    // MY FAVORITE SUBJECT — PREMIUM CLASSROOM GAME
+    // =====================================================
+
+    'my-favorite-subject': base(
+      'My Favorite Subject — Wonder World 5 Unit 4',
+      'https://my-favorite-subject.teacherkhen.com/',
+      'premium',
+      'MFSUBJECT',
+      hasFavoriteSubject,
+      favoriteSubjectPreview,
+      'my-favorite-subject'
     ),
 
     // =====================================================
@@ -1238,9 +1287,12 @@ async function createGameThumbnail(slug, data) {
   const isRace = slug === 'phonics-race';
   const isSpider = slug === 'spiderweb-free';
   const isHoop = slug === 'hoop-it-up';
+  const isFavoriteSubject = slug === 'my-favorite-subject';
 
-    const theme = isHoop
-      ? ['#7c2d12', '#ea580c']
+    const theme = isFavoriteSubject
+      ? ['#111b3b', '#5878ff']
+      : isHoop
+        ? ['#7c2d12', '#ea580c']
       : isPop
         ? ['#082c50', '#2066a8']
         : isRace
@@ -1314,6 +1366,18 @@ async function createGameThumbnail(slug, data) {
       text: w
     }));
  
+  } else if (slug === 'my-favorite-subject') {
+
+    entries = (data.subjects || []).map(subject => ({
+      text: subject.name || 'Subject',
+      image:
+        data.assets?.[subject.image] ||
+        (typeof subject.image === 'string' &&
+          subject.image.startsWith('data:image/')
+          ? subject.image
+          : null)
+    }));
+
   } else if (slug === 'hoop-it-up') {
 
       entries = (data.questions || []).map(q => ({
@@ -2690,8 +2754,17 @@ if (l.game_slug === 'hoop-it-up') {
         300000
       );
 
+      let launchUrl = url;
+
+      if (l.game_slug === 'my-favorite-subject') {
+        const target = new URL(url);
+        target.searchParams.set('tkCommunity', 'my-favorite-subject');
+        target.searchParams.set('tkLesson', l.id);
+        launchUrl = target.href;
+      }
+
       popup.location.href =
-        url.split('#')[0] +
+        launchUrl.split('#')[0] +
         '#tk-community';
 
     } catch (err) {
