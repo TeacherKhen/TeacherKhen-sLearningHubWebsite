@@ -627,13 +627,14 @@ async function signupUser() {
         data,
         error
     } =
-        await supabaseClient.auth.signUp({
+         await supabaseClient.auth.signUp({
+             email: email,
+             password: password,
+             options: {
+                 emailRedirectTo: 'https://teacherkhen.com/email-confirmed.html'
+             }
+         });
 
-            email: email,
-
-            password: password
-
-        });
 
     if (error) {
 
