@@ -159,9 +159,63 @@ const setWords = d => {
     Number.isInteger(Number(d.winScore)) &&
     Number(d.winScore) >= 1;
 
+  
+  // =====================================================
+  // PREPOSITION ADVENTURE — COMMUNITY JSON VALIDATOR
+  // =====================================================
+
+  const PREPOSITION_NAMES = [
+    'in',
+    'on',
+    'under',
+    'behind',
+    'in front of',
+    'between',
+    'next to',
+    'by',
+    'below'
+  ];
+
+  const hasPrepositionAdventure = d =>
+    !!d &&
+    !Array.isArray(d) &&
+    d.game === 'preposition-adventure' &&
+    d.version === 1 &&
+    Array.isArray(d.cards) &&
+    d.cards.length >= 1 &&
+    d.cards.length <= 9 &&
+    d.cards.every(card =>
+      card &&
+      typeof card.name === 'string' &&
+      PREPOSITION_NAMES.includes(card.name) &&
+      (
+        card.sentence == null ||
+        typeof card.sentence === 'string'
+      )
+    );
+
+  const prepositionAdventurePreview = d =>
+    d.cards.map(card => card.name);
+
+
   // =========================================================
   // GAME REGISTRY — ALL 20 GAMES
   // =========================================================
+
+  
+    // =====================================================
+    // PREPOSITION ADVENTURE
+    // =====================================================
+
+    'preposition-adventure': base(
+      'Preposition Adventure',
+      'https://YOUR-GAME-URL/',
+      'free',
+      'PREPOSITION',
+      hasPrepositionAdventure,
+      prepositionAdventurePreview,
+      'preposition-adventure'
+    ),
 
   const hasRandomPicker = d =>
   !!d &&
@@ -1376,6 +1430,12 @@ async function createGameThumbnail(slug, data) {
           subject.image.startsWith('data:image/')
           ? subject.image
           : null)
+    }));
+
+  } else if (slug === 'preposition-adventure') {
+
+    entries = data.cards.map(card => ({
+      text: card.name.toUpperCase()
     }));
 
   } else if (slug === 'hoop-it-up') {
