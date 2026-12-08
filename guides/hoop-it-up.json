@@ -65,5 +65,5 @@
     }
   ],
   "jsonHelp": "This file (hoop-it-up.json) is the WEBSITE INSTRUCTION GUIDE. Put it in your website's guides/ folder and connect it to the Hoop It Up! guide entry in your website. It supplies the title, description, step-by-step instructions, button explanations, and this JSON help text. It does NOT contain review questions and does NOT load questions into the game. Keep your question-set JSON as a separate file using the question format supported by Hoop It Up! or your Community lesson system. Do not rename the keys in this guide unless you also update the website code that reads them. After editing this file, save it as UTF-8 JSON and validate it with a JSON validator before publishing.",
-  "videoLink": "https://www.youtube.com/shorts/eJRKJm6CTSA"
+  "video": "https://www.youtube.com/shorts/eJRKJm6CTSA"
 }
