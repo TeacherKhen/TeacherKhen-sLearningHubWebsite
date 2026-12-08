@@ -256,7 +256,6 @@ const games = [
         guide: "guides/preposition-adventure-instructions.json",
         url: "https://preposition.teacherkhen.com/",
         image: "preposition.gif",
-        category: "Speaking",
         grades: "Grade 4",
         access: "free"
     },
