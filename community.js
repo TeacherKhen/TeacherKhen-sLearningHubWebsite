@@ -202,21 +202,6 @@ const setWords = d => {
   // GAME REGISTRY — ALL 20 GAMES
   // =========================================================
 
-  
-    // =====================================================
-    // PREPOSITION ADVENTURE
-    // =====================================================
-
-    'preposition-adventure': base(
-      'Preposition Adventure',
-      'https://YOUR-GAME-URL/',
-      'free',
-      'PREPOSITION',
-      hasPrepositionAdventure,
-      prepositionAdventurePreview,
-      'preposition-adventure'
-    ),
-
   const hasRandomPicker = d =>
   !!d &&
   !Array.isArray(d) &&
@@ -328,6 +313,16 @@ const flippingCardsPreview = d =>
     d.subjects.map(s => s.name);
 
   const GAMES = {
+
+    'preposition-adventure': base(
+      'Preposition Adventure',
+      'https://preposition.teacherkhen.com/',
+      'free',
+      'PREPOSITION',
+      hasPrepositionAdventure,
+      prepositionAdventurePreview,
+      'preposition-adventure'
+    ),
 
     'click-it': base(
       'Click It!',
@@ -472,7 +467,7 @@ const flippingCardsPreview = d =>
 
     'flipping-cards': base(
       'FlipQuest: Magic Card Adventure',
-      'https://YOUR-FLIPQUEST-GAME-URL/',
+      'https://card-flipping.teacherkhen.com/',
       'free',
      'FLIPPINGCARDS',
       hasFlippingCards,
