@@ -1,0 +1,101 @@
+{
+  "title": "Preposition Adventure",
+  "description": "A simple classroom game for learning prepositions and classroom objects.",
+  "steps": [
+    "Open Preposition Adventure.",
+    "Go to the presentation and use the Next arrow to see each preposition with its picture and the related objects with their names.",
+    "Move to the classroom objects activity.",
+    "Select an object to add it to the playground. Drag it to show where it is.",
+    "Use the object controls to change its size or layer position, or delete it when needed.",
+    "Use the drawing tools to mark the playground or clear your drawings."
+  ],
+  "buttons": [
+    {
+      "name": "Next arrow",
+      "meaning": "Show the next preposition presentation."
+    },
+    {
+      "name": "Object pictures",
+      "meaning": "Select an object and add it to the playground."
+    },
+    {
+      "name": "Move Objects",
+      "meaning": "Move objects around the playground."
+    },
+    {
+      "name": "Up arrow",
+      "meaning": "Bring the selected object in front of other objects."
+    },
+    {
+      "name": "Down arrow",
+      "meaning": "Send the selected object behind other objects."
+    },
+    {
+      "name": "Delete",
+      "meaning": "Remove the selected object from the playground."
+    },
+    {
+      "name": "Pen",
+      "meaning": "Draw or write on the playground."
+    },
+    {
+      "name": "Eraser",
+      "meaning": "Erase pen marks."
+    },
+    {
+      "name": "Clear",
+      "meaning": "Clear the playground drawings."
+    },
+    {
+      "name": "Full Screen",
+      "meaning": "Expand the game to fill the screen."
+    },
+    {
+      "name": "Home",
+      "meaning": "Return to the title page."
+    },
+    {
+      "name": "Back",
+      "meaning": "Return to the previous screen."
+    }
+  ],
+  "jsonHelp": false,
+  "video": "",
+  "videoChannel": "",
+  "sections": [
+    {
+      "heading": "📚 Learn the prepositions",
+      "steps": [
+        "Open the presentation.",
+        "Look at the preposition picture.",
+        "Use the Next arrow on the right to continue.",
+        "Look at the related objects and read their names."
+      ]
+    },
+    {
+      "heading": "🧸 Build your classroom scene",
+      "steps": [
+        "Choose an object from the row of object pictures.",
+        "The object will appear in the playground.",
+        "Drag the object to show its position.",
+        "Select an object to show its controls.",
+        "Use the up and down arrows only when you want to change which object appears in front.",
+        "Use Delete to remove the selected object."
+      ]
+    },
+    {
+      "heading": "✏️ Use the drawing tools",
+      "steps": [
+        "Choose Pen to draw or write on the playground.",
+        "Use Eraser to remove pen marks.",
+        "Choose Clear to clear the drawings."
+      ]
+    }
+  ],
+  "tips": [
+    "Ask students: “Where is the ball?”",
+    "Encourage students to answer with a complete sentence, such as “The ball is in the box.”",
+    "Use the object playground to demonstrate different positions.",
+    "The up and down arrows change the object's layer order; touching or dragging an object should not automatically bring it forward or send it backward."
+  ]
+}
