@@ -1,0 +1,105 @@
+{
+  "title": "Colors Lesson",
+  "description": "A premium interactive colors lesson for elementary English learners. Students learn ten colors through a full-screen visual presentation, practise speaking with a color randomizer, and play a two-team color-tapping game. Use it for color recognition, listening, speaking, and classroom review.",
+  "steps": [
+    "Open Colors Lesson on your computer, tablet, or interactive touchscreen.",
+    "Log in with your registered account to access the premium game.",
+    "Use the Lesson section to present the ten colors. Display the color picture or individual flashcards on the full screen.",
+    "Review the color names with students. The color names are written in lowercase: yellow, green, blue, purple, red, pink, white, orange, black, and brown.",
+    "Open the What Color Do You Like? activity. The color circle on the left randomly flips through colors when you press Start.",
+    "When the randomizer stops, ask students to answer both speaking prompts: “What color is it? It’s _____.” and “What color do you like? I like _____.”",
+    "Open the Game section and choose One Screen or Two Teams. In Two-Team Mode, Team A and Team B play in their own separate areas.",
+    "Choose the game duration and movement speed. Select Slow, Average, or Fast to adjust how quickly the color discs appear and move.",
+    "Press Start for each team. Students tap the discs that match the color named at the top of their team's area.",
+    "Award points according to the game rules: a correct color tap earns 1 point, an incorrect tap deducts 1 point, and a bonus star is worth 3 points.",
+    "After five correct taps by a team, a bonus star appears in that team's play area. Students can tap the star to earn 3 extra points.",
+    "When the timer ends, review the scores and results. Reset the round to play again."
+  ],
+  "sections": [
+    {
+      "heading": "🌈 Color Presentation",
+      "steps": [
+        "Open the Lesson section and press Present to show the color presentation in full-screen mode.",
+        "Use the large all-colors picture to introduce the ten target colors.",
+        "Present the individual color flashcards one at a time for clearer viewing on a classroom TV or interactive whiteboard.",
+        "Ask students to say each color name aloud.",
+        "The ten target colors are yellow, green, blue, purple, red, pink, white, orange, black, and brown.",
+        "The color names should begin with lowercase letters."
+      ]
+    },
+    {
+      "heading": "🎨 What Color Do You Like? Activity",
+      "steps": [
+        "Open the What Color Do You Like? activity.",
+        "The activity has a color randomizer circle on the left and speaking prompts on the right.",
+        "Press Start to make the color circle flip quickly through the colors. The randomizer sound effect plays while it is running.",
+        "Press Stop to stop the randomizer and reveal the selected color.",
+        "Ask students the first question: “What color is it?” Students answer: “It’s _____.”",
+        "Ask students the second question: “What color do you like?” Students answer: “I like _____.”",
+        "Use one line for each question and one line for each answer.",
+        "Press Restore to return the activity to its starting state and play another round."
+      ]
+    },
+    {
+      "heading": "👾 Color Tapping Game",
+      "steps": [
+        "Open the Game section.",
+        "Choose One-Screen Mode for one shared play area or Two-Team Mode for Team A and Team B to play in separate areas.",
+        "In Two-Team Mode, each team has its own bordered play area, color target, score, timer, and Start, Stop, and Reset controls.",
+        "Choose the round duration: 1, 2, 3, 4, or 5 minutes.",
+        "Choose the movement speed: Slow, Average, or Fast. Slower movement is recommended when students are learning the game.",
+        "Press Start to begin. Color discs appear and move around the play area at the selected speed.",
+        "Look at the color name displayed at the top of the team's area. Students should tap only the discs that match that color.",
+        "A correct tap earns 1 point. A +1 point effect appears, and the correct-answer sound effect plays.",
+        "An incorrect tap deducts 1 point.",
+        "After a team makes five correct taps, a bonus star appears in that team's area. Tap the star to earn 3 bonus points. The star bonus plays the “bling.mp3” sound effect.",
+        "Each team plays independently in its own area. In Two-Team Mode, both teams can play and tap at the same time.",
+        "The game should provide a fair number of correct-color opportunities for both teams.",
+        "Press Stop to pause the current round. Press Reset to restart the round and clear the current scores."
+      ]
+    },
+    {
+      "heading": "👥 One-Screen and Two-Team Modes",
+      "steps": [
+        "One-Screen Mode: Students share one game area and take turns identifying and tapping the target color.",
+        "Two-Team Mode: Team A and Team B play in separate, clearly bordered areas on the same screen.",
+        "Each team has its own target color, timer, score, and game controls.",
+        "In Two-Team Mode, students should tap only inside their team's play area.",
+        "Both teams can play at the same time. The game should keep the number of correct-color opportunities fair between the teams."
+      ]
+    },
+    {
+      "heading": "🔊 Sound Effects",
+      "steps": [
+        "The What Color Do You Like? randomizer uses “randomizer.mp3” while the colors are flipping.",
+        "A correct tap in the color game plays the correct-answer sound effect.",
+        "Tapping a bonus star plays “bling.mp3”.",
+        "Use the game's sound controls to adjust the sound level during the lesson."
+      ]
+    },
+    {
+      "heading": "📚 Classroom Activity Ideas",
+      "steps": [
+        "Color Recognition: Show a color and ask students to name it.",
+        "Speaking Practice: Ask “What color is it?” and have students answer “It’s _____.”",
+        "Personal Preferences: Ask “What color do you like?” and have students answer “I like _____.”",
+        "Listening Practice: Say a color name and ask students to find or tap the matching color.",
+        "Team Competition: Use Two-Team Mode for a friendly color-recognition challenge.",
+        "Speed Practice: Change the movement speed to give students an easier or more challenging round."
+      ]
+    }
+  ],
+  "jsonHelp": true,
+  "tips": [
+    "Use full-screen presentation mode when displaying the all-colors picture or individual flashcards on a smart board.",
+    "Make sure the classroom display is set to a suitable resolution so the color pictures remain clear.",
+    "Practise the two speaking patterns before starting the randomizer activity.",
+    "Encourage students to answer in complete sentences: “It’s _____.” and “I like _____.”",
+    "Start the color tapping game at Slow speed for beginners.",
+    "Use Average or Fast speed when students are comfortable recognizing the colors.",
+    "Explain that correct taps add 1 point and incorrect taps subtract 1 point.",
+    "Remind students that a bonus star appears after five correct taps and is worth 3 points.",
+    "In Two-Team Mode, make sure each team understands which side of the screen belongs to them.",
+    "Check the sound level before class so students can hear the randomizer and bonus effects."
+  ]
+}
