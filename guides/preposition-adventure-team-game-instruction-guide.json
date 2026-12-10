@@ -1,0 +1,89 @@
+{
+  "title": "Preposition Adventure (Team Game)",
+  "description": "A premium classroom team game for practicing prepositions and classroom vocabulary. Students work in teams to show the correct position of objects and earn points.",
+  "steps": [
+    "Open Preposition Adventure (Team Game).",
+    "Choose or review the game settings before starting.",
+    "Divide the class into two teams.",
+    "Read or display the preposition challenge for the teams.",
+    "Have the teams take turns placing or identifying objects to show the correct position.",
+    "Check each team's answer and use the scoring controls to award points.",
+    "Continue until the planned questions or rounds are complete.",
+    "Review the scores and celebrate the teams' participation."
+  ],
+  "buttons": [
+    {
+      "name": "Settings",
+      "meaning": "Open the game settings. Use the available options to configure the game before playing."
+    },
+    {
+      "name": "Randomize Questions",
+      "meaning": "Change the question order when this option is available and enabled."
+    },
+    {
+      "name": "Sync",
+      "meaning": "Use the synchronization option when setting up the team game, if it is available in the game."
+    },
+    {
+      "name": "Team A +",
+      "meaning": "Add a point to Team A's score."
+    },
+    {
+      "name": "Team B +",
+      "meaning": "Add a point to Team B's score."
+    },
+    {
+      "name": "Full Screen",
+      "meaning": "Expand the game to fill the screen."
+    },
+    {
+      "name": "Home",
+      "meaning": "Return to the title page."
+    },
+    {
+      "name": "Back",
+      "meaning": "Return to the previous screen, when available."
+    }
+  ],
+  "jsonHelp": false,
+  "video": "",
+  "videoChannel": "",
+  "sections": [
+    {
+      "heading": "👥 Get ready to play",
+      "steps": [
+        "Open the game and review the settings before the first round.",
+        "Divide the class into Team A and Team B.",
+        "Choose the available question and synchronization settings that suit your class.",
+        "Explain that teams will take turns answering the preposition challenges."
+      ]
+    },
+    {
+      "heading": "📍 Play the preposition challenge",
+      "steps": [
+        "Show the current challenge to the class.",
+        "Invite the team whose turn it is to answer.",
+        "Ask students to identify or demonstrate the correct position of the object.",
+        "Check the answer before awarding a point.",
+        "Continue taking turns between the two teams."
+      ]
+    },
+    {
+      "heading": "⭐ Keep score",
+      "steps": [
+        "Use Team A + to add a point to Team A.",
+        "Use Team B + to add a point to Team B.",
+        "Keep the scoring consistent by awarding points only after checking each answer.",
+        "Review the scores when the game or planned rounds are finished."
+      ]
+    }
+  ],
+  "tips": [
+    "Ask students to answer using a complete sentence, such as “The ball is under the table.”",
+    "Encourage every student to participate when their team is answering.",
+    "Review the target prepositions before starting the team rounds.",
+    "Check the answer before adding points so both teams are scored fairly.",
+    "Use the settings before the game begins to prepare the question order and synchronization options.",
+    "The video tutorial can be added later by entering its link in the video field."
+  ]
+}
