@@ -357,6 +357,15 @@ const games = [
        grades: "Grade 5",
        access: "premium"
    },
+   
+   {
+       title: "Colors Lesson",
+       categories: ["vocabulary", "classroom"],
+       guide: "guides/colors-lesson-instructions.json",
+       url: "http://colors.teacherkhen.com/",
+       image: "colors.gif",
+       access: "premium"
+   },
 
 ];
 
