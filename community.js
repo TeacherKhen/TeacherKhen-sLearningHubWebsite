@@ -197,6 +197,50 @@ const setWords = d => {
   const prepositionAdventurePreview = d =>
     d.cards.map(card => card.name);
 
+  const hasPrepositionAdventure = d =>
+  !!d &&
+  !Array.isArray(d) &&
+  d.game === 'preposition-adventure' &&
+  d.version === 1 &&
+  Array.isArray(d.cards) &&
+  d.cards.length >= 1 &&
+  d.cards.length <= 9 &&
+  d.cards.every(card =>
+    card &&
+    typeof card.name === 'string' &&
+    PREPOSITION_NAMES.includes(card.name) &&
+    (
+      card.sentence == null ||
+      typeof card.sentence === 'string'
+    )
+  );
+
+const prepositionAdventurePreview = d =>
+  d.cards.map(card => card.name);
+
+
+// =====================================================
+// PREPOSITION ADVENTURE PREMIUM — COMMUNITY VALIDATOR
+// =====================================================
+
+const hasPrepositionAdventurePremium = d =>
+  !!d &&
+  !Array.isArray(d) &&
+  d.game === 'preposition-adventure-premium' &&
+  d.version === 1 &&
+  Array.isArray(d.cards) &&
+  d.cards.length >= 1 &&
+  d.cards.length <= 9 &&
+  d.cards.every(card =>
+    card &&
+    typeof card.name === 'string' &&
+    PREPOSITION_NAMES.includes(card.name) &&
+    (
+      card.sentence == null ||
+      typeof card.sentence === 'string'
+    )
+  );
+
 
   // =========================================================
   // GAME REGISTRY — ALL 20 GAMES
@@ -323,6 +367,20 @@ const flippingCardsPreview = d =>
       prepositionAdventurePreview,
       'preposition-adventure'
     ),
+
+      // ============================================
+      // PREPOSITION ADVENTURE — PREMIUM
+      // ============================================
+
+      'preposition-adventure-premium': base(
+        'Preposition Adventure Premium',
+        'https://preposition-premium.teacherkhen.com/',
+        'premium',
+        'PREPOSITIONPREMIUM',
+        hasPrepositionAdventurePremium,
+        prepositionAdventurePreview,
+        'preposition-adventure'
+      ),
 
     'click-it': base(
       'Click It!',
