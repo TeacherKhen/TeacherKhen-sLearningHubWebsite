@@ -177,27 +177,6 @@ const setWords = d => {
   ];
 
   const hasPrepositionAdventure = d =>
-    !!d &&
-    !Array.isArray(d) &&
-    d.game === 'preposition-adventure' &&
-    d.version === 1 &&
-    Array.isArray(d.cards) &&
-    d.cards.length >= 1 &&
-    d.cards.length <= 9 &&
-    d.cards.every(card =>
-      card &&
-      typeof card.name === 'string' &&
-      PREPOSITION_NAMES.includes(card.name) &&
-      (
-        card.sentence == null ||
-        typeof card.sentence === 'string'
-      )
-    );
-
-  const prepositionAdventurePreview = d =>
-    d.cards.map(card => card.name);
-
-  const hasPrepositionAdventure = d =>
   !!d &&
   !Array.isArray(d) &&
   d.game === 'preposition-adventure' &&
