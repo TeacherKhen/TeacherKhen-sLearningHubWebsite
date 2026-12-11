@@ -606,6 +606,36 @@ const flippingCardsPreview = d =>
     ),
 
     // =====================================================
+    // COLORS LESSON — PREMIUM GAME
+    // =====================================================
+
+    'colors-lesson': base(
+      'Colors Lesson',
+      'https://colors.teacherkhen.com/',
+      'premium',
+      'COLORSLESSON',
+
+      d =>
+        !!d &&
+        !Array.isArray(d) &&
+        d.game === 'colors-lesson' &&
+        d.version === 1 &&
+        Array.isArray(d.colors) &&
+        d.colors.length === 10 &&
+        new Set(d.colors).size === 10 &&
+        d.colors.every(color =>
+          [
+            'yellow', 'green', 'blue', 'purple', 'red',
+            'pink', 'white', 'orange', 'black', 'brown'
+          ].includes(color)
+        ),
+
+      d => d.colors,
+
+      'colors-lesson'
+    ),
+
+    // =====================================================
     // MY FAVORITE SUBJECT — PREMIUM CLASSROOM GAME
     // =====================================================
 
