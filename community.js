@@ -358,7 +358,7 @@ const flippingCardsPreview = d =>
         'PREPOSITIONPREMIUM',
         hasPrepositionAdventurePremium,
         prepositionAdventurePreview,
-        'preposition-adventure'
+        'preposition-adventure-premium'
       ),
 
     'click-it': base(
