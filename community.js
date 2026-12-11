@@ -1340,7 +1340,113 @@ const flippingCardsPreview = d =>
    AUTOMATIC JSON-BASED GAME THUMBNAILS
    ========================================================= */
 
+// =========================================================
+// COLORS LESSON — DEDICATED 16:9 THUMBNAIL
+// =========================================================
+
+function createColorsLessonThumbnail(data) {
+  const colors = [
+    'yellow', 'green', 'blue', 'purple', 'red',
+    'pink', 'white', 'orange', 'black', 'brown'
+  ];
+
+  if (
+    !Array.isArray(data?.colors) ||
+    data.colors.length !== 10
+  ) return null;
+
+  const W = 480;
+  const H = 270;
+
+  const canvas = document.createElement('canvas');
+  canvas.width = W;
+  canvas.height = H;
+
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+
+  // Background
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, '#172554');
+  bg.addColorStop(1, '#312e81');
+
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, W, H);
+
+  // Title
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#ffffff';
+  ctx.font = "bold 31px 'Comic Neue', sans-serif";
+
+  ctx.fillText('COLORS LESSON', W / 2, 43);
+
+  // Subtitle
+  ctx.font = "17px 'Comic Neue', sans-serif";
+  ctx.fillStyle = '#dbeafe';
+  ctx.fillText('Learn the 10 colors!', W / 2, 76);
+
+  const positions = [
+    [72, 137], [184, 137], [296, 137],
+    [408, 137], [128, 220], [240, 220],
+    [352, 220], [72, 220], [184, 220],
+    [408, 220]
+  ];
+
+  const radius = 25;
+
+  data.colors.forEach((name, i) => {
+    const color = String(name).toLowerCase();
+    const [x, y] = positions[i];
+
+    ctx.save();
+
+    ctx.shadowColor = 'rgba(0,0,0,.35)';
+    ctx.shadowBlur = 9;
+    ctx.shadowOffsetY = 3;
+
+    ctx.beginPath();
+    ctx.arc(x, y, radius, 0, Math.PI * 2);
+    ctx.fillStyle = color;
+    ctx.fill();
+
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
+
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = 'rgba(255,255,255,.85)';
+    ctx.stroke();
+
+    ctx.restore();
+
+    ctx.fillStyle =
+      color === 'white' || color === 'yellow'
+        ? '#ffffff'
+        : '#ffffff';
+
+    ctx.font = "bold 12px 'Comic Neue', sans-serif";
+    ctx.textAlign = 'center';
+    ctx.fillText(
+      color,
+      x,
+      y + radius + 17
+    );
+  });
+
+  try {
+    return canvas.toDataURL('image/jpeg', 0.75);
+  } catch (err) {
+    console.warn('Colors Lesson thumbnail failed:', err);
+    return null;
+  }
+}
+  
 async function createGameThumbnail(slug, data) {
+
+   // Colors Lesson — dedicated thumbnail.
+  if (slug === 'colors-lesson') {
+    return createColorsLessonThumbnail(data);
+  }
 
   // Jungle Game — dedicated content-based thumbnail.
   if (slug === 'jungle-game-spelling-a-sentence') {
