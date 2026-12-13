@@ -1,35 +1,3 @@
-{
-  "title": "Card Flipping",
-  "description": "A free interactive card game for teachers and students. Use it for phonics, vocabulary, grammar, reading, science, math, PE, and other classroom review activities. Choose Matching, Quiz, or Reveal mode, then play on one screen or with two teams.",
-  "steps": [
-    "Open Card Flipping at http://card-flipping.teacherkhen.com/ on your computer, tablet, or interactive touchscreen.",
-    "Choose one of the three game modes: Matching, Quiz, or Reveal. Read the mode instructions below so you know what students need to do.",
-    "Choose One-Screen Mode for the whole class to play together, or Two-Team Mode to let Team A and Team B play in separate areas.",
-    "Prepare your cards. Add your own words, pictures, questions, or other lesson content, or import a card set you have already saved.",
-    "Choose the card layout and the number of cards per line. Use fewer cards for an easier activity and more cards for a bigger challenge.",
-    "Start the game. Students take turns tapping or clicking a card to flip it and reveal what is on it.",
-    "Follow the rules for the selected mode: find matching pairs, answer the revealed question, or use the revealed card for a guessing or speaking activity.",
-    "Keep track of the scores and results while students play. In Two-Team Mode, each team plays in its own area.",
-    "When the round is finished, review the results. Start another round or prepare a different card set for your next lesson."
-  ],
-  "sections": [
-    {
-      "heading": "🃏 Matching Mode",
-      "steps": [
-        "The goal is to find two cards that belong together, such as a word and its picture.",
-        "Tap or click one card to flip it and reveal its content.",
-        "Tap or click a second card to reveal its content.",
-        "Look at both cards and decide whether they match. The game checks the pair automatically.",
-        "If the cards match, they move to the centre and stay there. If they do not match, continue by choosing another pair.",
-        "Keep playing until all matching pairs have been found or the round ends.",
-        "Example: Match the word APPLE with the picture of an apple."
-      ]
-    },
-    {
-      "heading": "❓ Quiz Mode",
-      "steps": [
-        "Choose a card and tap or click it to reveal a question, word, or picture.",
-        "Ask the student to read, identify, or answer what is shown.",
         "Give the student time to answer before recording the result.",
         "Use the correct/check or incorrect/X response control provided in the game to record the answer.",
         "Continue with another card and give other students or team members a turn.",
@@ -70,6 +38,8 @@
     }
   ],
   "jsonHelp": true,
+  "video": "",
+  "videoChannel": "",
   "tips": [
     "Start with a small number of cards when students are new to the game.",
     "Use large, clear pictures and short words so students can read the cards easily.",
