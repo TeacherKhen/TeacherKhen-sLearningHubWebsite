@@ -1,3 +1,29 @@
+  "jsonHelp": true,
+  "video": "https://www.youtube.com/shorts/wtAQweZPkK4",
+  "videoChannel": "https://www.youtube.com/@khenethavila/featured",
+  "sections": [
+    {
+      "heading": "🔎 Game 01 — Spot the Difference",
+      "steps": [
+        "Compare Picture A with Picture B.",
+        "Tap an object that is different between the two pictures.",
+        "Look at the revealed subject name.",
+        "Select NEXT and continue until all differences are found.",
+        "Review the subjects shown in the completion panel, then select CONTINUE.",
+        "Optional: Select WATCH SONG to open the lesson song on YouTube in a new tab."
+      ]
+    },
+    {
+      "heading": "🔤 Game 02 — Spelling Game",
+      "steps": [
+        "Look at the subject picture.",
+        "Find the moving letter choices around the central answer boxes.",
+        "Tap the letters in the correct spelling order. Each letter moves into the next empty box.",
+        "Tap a letter in an answer box to return it to the moving choices.",
+        "Select CLEAR to start the word again.",
+        "Select CHECK ANSWER to check the completed word.",
+        "When the answer is correct, select NEXT WORD to continue."
+      ]
     },
     {
       "heading": "🗣️ Game 03 — What's Your Favorite Subject?",
@@ -38,57 +64,27 @@
         "Select NEXT QUESTION to continue through all 20 questions.",
         "At the end, review your score and choose PLAY AGAIN or CONTINUE."
       ]
-    }
-  ],
-  "navigation": {
-    "next_button": "Select NEXT at the bottom-right to move forward.",
-    "back_button": "Select BACK at the bottom-right to return to the previous activity.",
-    "progress_indicators": "The dots at the bottom show the current activity and overall progress.",
-    "keyboard": {
-      "right_arrow": "Move to the next activity.",
-      "left_arrow": "Return to the previous activity.",
-      "escape": "Close the Teacher Settings panel or another open modal when supported."
-    },
-    "important": "Use the in-game NEXT, BACK, CONTINUE, and activity buttons whenever possible. Some activities have their own buttons, such as NEXT WORD, NEXT ROUND, and NEXT QUESTION."
-  },
-  "teacher_settings": {
-    "open": "Select the gear icon in the top bar to open Lesson Settings.",
-    "tabs": [
-      {
-        "name": "Lesson Content",
-        "details": "Edit subject names, spelling, and subject pictures. These subjects are used across the activities."
-      },
-      {
-        "name": "Spot the Difference",
-        "details": "Select and drag objects in Picture A or Picture B to reposition them. Use the picture-size slider to resize an object and the rotation slider to rotate it. Replace the Spot the Difference background or reset positions when needed. Select PREVIEW GAME to test the picture layout."
-      },
-      {
-        "name": "Students",
-        "details": "Edit the class list, add students, or remove names that are no longer needed."
-      },
-      {
-        "name": "Import / Export",
-        "details": "Select EXPORT LESSON JSON to save the lesson content, student list, Spot the Difference layout, and supported uploaded assets. Select IMPORT LESSON JSON to load a previously exported lesson file. Select RESET ALL TO DEFAULT only if you want to restore the original lesson content and positions."
-      }
-    ],
-    "save": "Select SAVE CHANGES to apply your settings, then close the panel."
-  },
-  "supported_controls": [
-    {
-      "control": "Background music",
-      "action": "Turn the music on or off and adjust its volume with the slider."
     },
     {
-      "control": "Sound effects",
-      "action": "Turn sound effects on or off and adjust their volume with the slider."
+      "heading": "🧭 Navigation and classroom controls",
+      "steps": [
+        "Select NEXT at the bottom-right to move forward.",
+        "Select BACK at the bottom-right to return to the previous activity.",
+        "The dots at the bottom show the current activity and overall progress.",
+        "Keyboard controls: Right Arrow — Move to the next activity. Left Arrow — Return to the previous activity. Escape — Close the Teacher Settings panel or another open modal when supported.",
+        "Use the in-game NEXT, BACK, CONTINUE, and activity buttons whenever possible. Some activities have their own buttons, such as NEXT WORD, NEXT ROUND, and NEXT QUESTION."
+      ]
     },
     {
-      "control": "Full Screen",
-      "action": "Expand the game for a projector, TV, or interactive smart board."
-    },
-    {
-      "control": "Teacher Settings",
-      "action": "Open the gear icon to edit lesson content, student names, Spot the Difference positions, and JSON lesson files."
+      "heading": "⚙️ Teacher Settings",
+      "steps": [
+        "Select the gear icon in the top bar to open Lesson Settings.",
+        "Lesson Content: Edit subject names, spelling, and subject pictures. These subjects are used across the activities.",
+        "Spot the Difference: Select and drag objects in Picture A or Picture B to reposition them. Use the picture-size slider to resize an object and the rotation slider to rotate it. Replace the Spot the Difference background or reset positions when needed. Select PREVIEW GAME to test the picture layout.",
+        "Students: Edit the class list, add students, or remove names that are no longer needed.",
+        "Import / Export: Select EXPORT LESSON JSON to save the lesson content, student list, Spot the Difference layout, and supported uploaded assets. Select IMPORT LESSON JSON to load a previously exported lesson file. Select RESET ALL TO DEFAULT only if you want to restore the original lesson content and positions.",
+        "Select SAVE CHANGES to apply your settings, then close the panel."
+      ]
     }
   ],
   "tips": [
@@ -99,15 +95,10 @@
     "Encourage students to say the subject names aloud while spelling and matching.",
     "For group matching, turn on Multiple students per subject before selecting START STRIPS.",
     "Use REVEAL ANSWER as a learning aid when students need help, not only as a way to finish a question.",
-    "Teachers should test the game and check the lesson content before class."
-  ],
-  "important_notes": [
+    "Teachers should test the game and check the lesson content before class.",
     "The guide describes the controls and activities found in the current My Favorite Subject HTML game.",
     "The WATCH SONG button opens YouTube in a separate browser tab; it does not play the video inside the game.",
     "The lesson-content JSON used by Import / Export is a separate file format from this instruction-guide JSON. Do not import this guide file through the lesson JSON importer in Teacher Settings.",
     "The game lesson uses the subject names and student list saved in the lesson preset or imported lesson JSON."
-  ],
-  "jsonHelp": true,
-  "video": "https://www.youtube.com/shorts/wtAQweZPkK4",
-  "videoChannel": "https://www.youtube.com/@khenethavila/featured"
+  ]
 }
