@@ -19,6 +19,16 @@ const games = [
         grades: "Teachers",
         access: "free"
     },
+   
+    {
+       title: "Hue Hunt",
+       categories: ["classroom", "vocabulary", "action"],
+       guide: "guides/Hue_Hunt_Instruction_Guide.json",
+       url: "http://hue-hunt.teacherkhen.com/",
+       image: "hue hunt.png",
+       grades: "Grades 1–6",
+       access: "free"
+   },
 
     {
         title: "Classroom Cafe",
