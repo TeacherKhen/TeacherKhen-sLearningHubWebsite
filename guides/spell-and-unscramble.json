@@ -1,0 +1,106 @@
+{
+  "title": "Spell & Unscramble",
+  "description": "A jungle-themed English classroom arcade game for practicing spelling and sentence building. Students tap or drag flying letters and words into the correct order. Play solo or compete in two teams with independent boards, timers, and scores.",
+  "steps": [
+    "Open Spell & Unscramble from Teacher Khen's Learning Hub. Sign in with your Teacher Khen account if the game asks you to log in.",
+    "Choose Single Player to play alone or Two Teams to let Team A and Team B play at the same time.",
+    "In Spelling mode, look at the picture clue when one is provided. Tap the flying letters in the correct order to spell the word.",
+    "In Unscramble the Sentence mode, tap the flying words in the correct order to build a complete sentence.",
+    "You can touch and hold a flying letter or word, then drag it to another place on your team's play area.",
+    "Your selected letters or words appear in the answer area. Read your answer carefully before checking it.",
+    "Select Check Answer. If the answer is correct, read the displayed answer before selecting Next to continue. If it is incorrect, try again.",
+    "Use Clear to remove the current answer, Repeat to restart the current challenge, or Next to move forward after reviewing the answer.",
+    "In Two Teams mode, each team has its own question progress, answer area, timer, and score. The teams can play at the same time.",
+    "Open Settings to add or remove challenges, upload optional picture clues, change flying speed, and choose whether both teams receive synchronized questions. When synchronization is turned off, each team's questions change independently without refreshing the game.",
+    "Complete all challenges to see the final results. If the other team is still playing, a finished team can select Play Again · Reveal My Score to distribute its own coins and reveal its score without waiting.",
+    "If both teams wait for the shared result, both scores are revealed together after both teams finish and the golden coins are distributed. Select Start Again — Both Teams to begin a new synchronized round."
+  ],
+  "buttons": [
+    {
+      "name": "Single Player / Two Teams",
+      "meaning": "Switch between individual play and the two-team game."
+    },
+    {
+      "name": "Settings",
+      "meaning": "Add or remove spelling and sentence challenges, upload optional picture clues, set flying speed, synchronize or separate team questions, and export or import question sets as JSON."
+    },
+    {
+      "name": "Check Answer",
+      "meaning": "Check the letters or words arranged in the answer area."
+    },
+    {
+      "name": "Clear",
+      "meaning": "Remove the current answer so students can start arranging it again."
+    },
+    {
+      "name": "Repeat",
+      "meaning": "Restart the current challenge."
+    },
+    {
+      "name": "Next",
+      "meaning": "Move to the next challenge. After checking an answer, use Next when students are ready to continue."
+    },
+    {
+      "name": "Music: On / Off",
+      "meaning": "Turn the background music on or off."
+    },
+    {
+      "name": "Music slider",
+      "meaning": "Adjust the background music volume."
+    },
+    {
+      "name": "SFX slider",
+      "meaning": "Adjust sound effects volume."
+    },
+    {
+      "name": "Full Screen",
+      "meaning": "Expand the game to fill the screen."
+    },
+    {
+      "name": "Log out",
+      "meaning": "Sign out of the Teacher Khen account."
+    },
+    {
+      "name": "Play Again · Reveal My Score",
+      "meaning": "When one team has finished and the other team is still playing, distribute only that team's golden coins and reveal only that team's score. The other team can continue playing."
+    },
+    {
+      "name": "Start Again — Both Teams",
+      "meaning": "After both teams complete the shared final-score reveal, restart both teams together with reset scores, timers, and progress."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "🏆 Scoring System",
+      "steps": [
+        "Correct answer in 5 seconds or less: 10 points.",
+        "Correct answer in 6–8 seconds: 8 points.",
+        "Correct answer in 9 seconds or more: 5 points.",
+        "Wrong answer: deduct 3 points."
+      ]
+    },
+    {
+      "heading": "🪙 Golden Coins and the Capybara",
+      "steps": [
+        "Correct answers earn golden coins that travel toward the dancing capybara.",
+        "The capybara grows as students earn rewards and becomes smaller after wrong answers.",
+        "At the end of the game, coins travel to the relevant team's scoreboard during the score reveal."
+      ]
+    },
+    {
+      "heading": "👥 Two-Team Question Settings",
+      "steps": [
+        "When Synchronize questions for both teams is checked, both teams receive the same questions.",
+        "When it is unchecked, each team receives different questions and their question progress changes independently. No game refresh is needed."
+      ]
+    }
+  ],
+  "tips": [
+    "Use a touchscreen or interactive smart board for tapping and dragging the flying letters and words.",
+    "In team mode, make sure students interact only with their own team's side of the board.",
+    "Encourage students to read the completed word or sentence before pressing Next.",
+    "Teachers can prepare custom challenges in Settings and keep backup copies using Export JSON.",
+    "The game is listed as a free game in the Learning Hub catalog."
+  ],
+  "video": ""
+}
