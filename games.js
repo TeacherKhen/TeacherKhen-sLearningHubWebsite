@@ -62,6 +62,16 @@ const games = [
         grades: "Grades 2–6",
         access: "free"
     },
+   
+    {
+       title: "Spell & Unscramble",
+       categories: ["english", "classroom", "arcade"],
+       guide: "guides/spell-and-unscramble.json",
+       url: "https://spell-and-unscramble.teacherkhen.com/",
+       image: "spell and unscramble.png",
+       grades: "Grades 1–6",
+       access: "free"
+   },
 
     {
         title: "The Great Fishing Challenge",
