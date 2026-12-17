@@ -136,6 +136,36 @@ const setWords = d => {
         typeof item.image === 'string'
       )
     );
+  
+// =====================================================
+// SPELL & UNSCRAMBLE — COMMUNITY JSON VALIDATOR
+// =====================================================
+
+const hasSpellAndUnscramble = d =>
+  Array.isArray(d) &&
+  d.length >= 1 &&
+  d.length <= 500 &&
+  d.every(item =>
+    item &&
+    typeof item === 'object' &&
+    !Array.isArray(item) &&
+    ['sentence', 'spelling'].includes(item.type) &&
+    typeof item.answer === 'string' &&
+    item.answer.trim().length > 0 &&
+    Array.isArray(item.tokens) &&
+    item.tokens.length >= 1 &&
+    item.tokens.every(token =>
+      typeof token === 'string' &&
+      token.length > 0
+    ) &&
+    (
+      item.image === undefined ||
+      typeof item.image === 'string'
+    )
+  );
+
+const spellAndUnscramblePreview = d =>
+  d.map(item => item.answer);
 
   const hasGiveKeep = d =>
     Array.isArray(d) &&
@@ -628,6 +658,19 @@ const flippingCardsPreview = d =>
       'JUNGLE',
       hasJungle,
       d => d.map(q => q.answer)
+    ),
+ 
+    // =====================================================
+    // SPELL & UNSCRAMBLE — FREE GAME
+    // =====================================================
+
+    'spell-and-unscramble': base(
+      'Spell & Unscramble',
+      'https://spell-and-unscramble.teacherkhen.com/',
+      'free',
+      'SPELLUNSCRAMBLE',
+      hasSpellAndUnscramble,
+      spellAndUnscramblePreview
     ),
    
       'random-picker': base(
@@ -1628,6 +1671,13 @@ async function createGameThumbnail(slug, data) {
         q.opts.find(o => o.c)?.t ||
         'Question',
       image: q.img || null
+    }));
+
+  } else if (slug === 'spell-and-unscramble') {
+
+    entries = data.map(item => ({
+      text: item.answer,
+      image: item.image || null
     }));
 
   } else if (slug === 'spelling-game') {
@@ -3318,10 +3368,10 @@ if (uploadFile.size > 10 * 1024 * 1024) {
 
     if (!access) return;
 
-    if (
-      game?.access_level === 'premium'
-    ) {
+    if (game?.access_level === 'premium') {
       access.value = 'premium';
+    } else if (game?.access_level === 'free') {
+      access.value = 'free';
     }
 
     access.querySelector(
