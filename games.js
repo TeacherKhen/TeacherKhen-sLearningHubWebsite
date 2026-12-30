@@ -279,6 +279,16 @@ const games = [
         grades: "Grade 4",
         access: "free"
     },
+  
+    {
+        title: "Phonics Night Market",
+        categories: ["phonics", "action"],
+        guide: "guides/Phonics_Night_Market_Instruction_Guide.json",
+        url: "http://phonics-night-market.teacherkhen.com/",
+        image: "phonics-night-market.gif",
+        grades: "Grades 1–6",
+        access: "free"
+    },
 
     {
         title: "Halloween Monster Egg",
