@@ -1,0 +1,80 @@
+{
+  "title": "Phonics Night Market",
+  "description": "A free two-team phonics review game for teachers and students. Type your own words, let teams read or spell them, and pick lucky lanterns that add, take away, steal or swap points. Play it on one screen with sound effects, a timer and a spoken final score.",
+  "steps": [
+    "Open Phonics Night Market at http://phonics-night-market.teacherkhen.com/ on your computer, tablet, or interactive touchscreen.",
+    "Type your words, one per line or separated by commas, or add a ready-made phonics set. Put [ ] around a sound to highlight it, such as [sh]ip.",
+    "Name the two teams.",
+    "Choose the game type: Read the word, or Listen and spell.",
+    "Set the turns for each team, timer, basic points, wrong-answer rule, twist level and twist cards.",
+    "Press Open the market! to start the game.",
+    "The team whose turn it is reads or spells the word. The teacher presses Correct or Not yet.",
+    "When a lantern round appears, the team picks lantern 1, 2 or 3 to reveal what happens to the score.",
+    "Teams take turns until all turns are used, or until the teacher presses End game.",
+    "Listen to the final score, see the winner, and practise any missed words together."
+  ],
+  "jsonHelp": true,
+  "video": "",
+  "videoChannel": "",
+  "sections": [
+    {
+      "heading": "📖 Read the Word",
+      "steps": [
+        "A word appears on the screen.",
+        "A student from the team reads it aloud.",
+        "Press Hear it if students need to listen to the word.",
+        "Press Correct or Not yet.",
+        "Example: The word [sh]ip appears with sh highlighted, and the student reads “ship.”"
+      ]
+    },
+    {
+      "heading": "👂 Listen and Spell",
+      "steps": [
+        "The word is hidden.",
+        "Press Hear it so the team can listen.",
+        "The team spells the word aloud or writes it on the board.",
+        "Press Show the word to check the spelling.",
+        "Press Correct or Not yet."
+      ]
+    },
+    {
+      "heading": "🏮 Points for a Correct Answer (basic points: 10)",
+      "steps": [
+        "Red envelope: +10. Double points: +20. Triple rocket: +30.",
+        "Sneaky steal: +10, then take 10 points from the other team.",
+        "Go again: +10 and play one more turn.",
+        "Lucky shield: +10 and block the next card that would cost your team points.",
+        "Swap scores: +10, then the two teams trade scores.",
+        "Stinky tofu bomb: lose 10 points.",
+        "Give points away: the other team gets 10 points.",
+        "Typhoon: lose half your points. It does not appear on the Gentle level."
+      ]
+    },
+    {
+      "heading": "💧 When a Word Is Not Read Correctly",
+      "steps": [
+        "With the starting rule, the team picks an oops lantern, then the other team gets a chance to steal.",
+        "Lose points: lose 5 points. Phew: no change. Lucky save: +5.",
+        "Other team scores: the other team gets 10 points.",
+        "Swap scores or Typhoon can also appear.",
+        "Steal chance: the other team reads or spells the same word for 10 points.",
+        "Change the If it is wrong setting to use only oops lanterns, only stealing, or neither."
+      ]
+    },
+    {
+      "heading": "💾 Save and Load Your Setup",
+      "steps": [
+        "Press Export file to save your words, team names and rules.",
+        "Move the file to another device.",
+        "Press Load file and choose it. Files must be 10 MB or smaller."
+      ]
+    }
+  ],
+  "tips": [
+    "Start with the Gentle level for young or new learners.",
+    "Practise one sound pattern at a time before mixing them.",
+    "Let the whole class repeat each word after the team answers.",
+    "Use Undo if you press the wrong button.",
+    "Test the sound on your classroom speakers before class."
+  ]
+}
